@@ -1,16 +1,16 @@
 {
   "username": "Gabriel-V-Mendes",
-  "generated_at": "2026-11-28T15:28:41Z",
-  "total_contributions": 145,
-  "current_streak": 5,
-  "longest_streak": 5,
+  "generated_at": "2026-11-29T15:29:49Z",
+  "total_contributions": 146,
+  "current_streak": 6,
+  "longest_streak": 6,
   "best_day": {
     "date": "2026-10-26",
     "level": 4,
     "count": 19
   },
   "monthly_totals": {
-    "2025-11": 8,
+    "2025-11": 0,
     "2025-12": 2,
     "2026-01": 3,
     "2026-02": 12,
@@ -22,44 +22,9 @@
     "2026-08": 16,
     "2026-09": 6,
     "2026-10": 48,
-    "2026-11": 44
+    "2026-11": 45
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 3,
-      "count": 8
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0,
@@ -462,7 +427,7 @@
     },
     {
       "date": "2026-02-18",
-      "level": 3,
+      "level": 2,
       "count": 7
     },
     {
@@ -1382,7 +1347,7 @@
     },
     {
       "date": "2026-08-21",
-      "level": 4,
+      "level": 3,
       "count": 12
     },
     {
@@ -1507,7 +1472,7 @@
     },
     {
       "date": "2026-09-15",
-      "level": 2,
+      "level": 1,
       "count": 4
     },
     {
@@ -1592,7 +1557,7 @@
     },
     {
       "date": "2026-10-02",
-      "level": 2,
+      "level": 1,
       "count": 4
     },
     {
@@ -1722,7 +1687,7 @@
     },
     {
       "date": "2026-10-28",
-      "level": 4,
+      "level": 3,
       "count": 11
     },
     {
@@ -1757,12 +1722,12 @@
     },
     {
       "date": "2026-11-04",
-      "level": 4,
+      "level": 3,
       "count": 13
     },
     {
       "date": "2026-11-05",
-      "level": 3,
+      "level": 2,
       "count": 8
     },
     {
@@ -1857,7 +1822,7 @@
     },
     {
       "date": "2026-11-24",
-      "level": 2,
+      "level": 1,
       "count": 4
     },
     {
@@ -1877,6 +1842,11 @@
     },
     {
       "date": "2026-11-28",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "level": 0,
       "count": 0
     }
